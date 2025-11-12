@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Space</title>
+    <link rel="icon" href="images/123.jpg">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header>
+        <div class="top-header d-flex align-items-center py-2">
+            <div class="container">
+                <div class="row d-flex align-items-center">
+                    <div class="col-6 col-md-2 col-md-4">
+                        <a href="">
+                            <img width="100" src="images/22222-removebg-preview.png" alt="logo">
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-2 col-md-4 ">
+                        <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+                    </div>
+
+                    <div class="col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end ">
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+                            <span>السلة</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                        <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+                            <span>الدخول</span>
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+                        <a href="">
+                            <span>الأقسام</span>
+                            <i class="fa-solid fa-list"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="buttom-header ">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container">
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div>
+                        <button class="navbar-toggler menu-icon " type="button " data-bs-toggle="offcanvas"
+                            href="#cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                        <button class="navbar-toggler menu-icon " type="button " data-bs-toggle="offcanvas"
+                            href="#login">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="index.html">الرئيسية</a></li>
+                            <li class="nav-item"><a class="nav-link" href="category.html">غرف الجلوس</a></li>
+                            <li class="nav-item"><a class="nav-link" href="category.html">غرف النوم</a></li>
+                            <li class="nav-item"><a class="nav-link" href="category.html">المطبخ</a></li>
+                            <li class="nav-item"><a class="nav-link" href="category.html">الحمام</a></li>
+                            <li class="nav-item"><a class="nav-link" href="category.html">المكتب</a></li>
+                            <li class="nav-item"><a class="nav-link" href="category.html">ديكورات و اكسسوارات</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- cart -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class=" row-mini-card">
+                <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img class="img-fluid w-25" src="images/لوحة.jpg" alt="">
+                        <p>لوحات دينية</p>
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn ">1</button>
+                            <button type="button" class="btn ">-</button>
+                        </div>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img class="img-fluid w-25" src="images/كنب ترابية.webp" alt="">
+                        <p>كنب لون ترابي </p>
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn ">1</button>
+                            <button type="button" class="btn ">-</button>
+                        </div>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img class="img-fluid w-25" src="images/طاولات قهوة.jpg" alt="">
+                        <p>طاولة قهوة </p>
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn ">1</button>
+                            <button type="button" class="btn ">-</button>
+                        </div>
+                    </div>
+                   
+
+                <div class="d-flex flex-column gap-3">
+                    <p class="alert alert-danger p-3 my-3 text-center">مجموع المنتجات 1000$</p>
+                    <button class="btn btn-primary w-100">عرض السلة</button>
+                    <button class="btn btn-danger w-100">إتمام الطلب</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- login -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="login"> تسجيل الدخول</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">اسم المستخدم </label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">تذكر بياناتي</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                </form>
+                <div class="alert alert-danger my-2 text-center">
+                    <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center mt-5">
+                <i class="fa-regular fa-user fa-5x"></i>
+                <p>لا يوجد لديك حساب؟</p>
+                <a href="" class="btn btn-danger w-100 text-white"> إنشاء حساب جديد</a>
+            </div>
+
+
+
+
+
+        </div>
+    </div>
+
+
+
+    <!-- start slider -->
+    <div class="slider mt-2">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12 col-md-8">
+                    <div id="carouselExampleSlidesOnly" class="carousel slide " data-bs-interval="3500"
+ data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/Dark Green White Minimalist Modern Furniture Blog Banner.jpg"
+                                    class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/Black And White Modern Luxury Review Properties Promotion Video.jpg"
+                                    class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/Brown & White Modern Simple Minimalist Furniture Interior Products Presentation.png"
+                                    class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mt-2 my-md-0">
+                    <img width="100%" src="images/Modern Interior Design Ideas Video.jpg" alt="">
+                    <img class="mt-2" width="100%"
+                        src="images/White Brown Modern Minimalist Real Estate Open House Video.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end slider -->
+
+    <!-- start categories -->
+    <style>
+        /* استعادة نفس قياسات صور الكروت وجعل الصورة تغطي الحاوية دون تشويه */
+        .card.cat {
+            overflow: hidden;
+            height: 350px;
+        }
+
+        .card.cat img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+
+    <section class="categories">
+        <h2 class="text-center section-title">كل ما يحتاجه منزلك</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-6 col-md-4 col-lg-2 p-1">
+                    <a href="category.html">
+                        <div class="card cat">
+                            <img class="img-fluid w-100" src="images/معيشة.jpg" alt="غرفة المعيشة">
+                        </div>
+                        <h3>غرفة المعيشة</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2 p-1">
+                    <a href="category.html">
+                        <div class="card cat">
+                            <img class="img-fluid w-100" src="images/اكل.jpg" alt="غرفة الطعام">
+                        </div>
+                        <h3>غرفة الطعام</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2 p-1">
+                    <a href="category.html">
+                        <div class="card cat">
+                            <img class="img-fluid w-100" src="images/نوم.jpg" alt="غرفة النوم">
+                        </div>
+                        <h3>غرفة النوم</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2 p-1">
+                    <a href="category.html">
+                        <div class="card cat">
+                            <img class="img-fluid w-100" src="images/بلكونة.jpg" alt="الشرفة">
+                        </div>
+                        <h3>الشرفة</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2 p-1">
+                    <a href="category.html">
+                        <div class="card cat">
+                            <img class="img-fluid w-100" src="images/مطبخ (1).jpg" alt="المطبخ">
+                        </div>
+                        <h3>المطبخ</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2 p-1">
+                    <a href="category.html">
+                        <div class="card cat">
+                            <img class="img-fluid w-100" src="images/مدخل.jpg" alt="المدخل">
+                        </div>
+                        <h3>المدخل</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- end categories -->
+
+    <!-- start products -->
+    <section class="products">
+        <h2 class="text-center section-title">اكتشف جديدنا</h2>
+        <div class="container">
+            <div class="btn-group mb-3 filter-button-group" role="group" aria-label="Basic example">
+                <button data-filter="*" type="button" class="btn btn-primary active">الكل</button>
+                <button data-filter=".fur" type="button" class="btn btn-primary">الاثاث</button>
+                <button data-filter=".dec" type="button" class="btn btn-primary">الديكورات</button>
+            </div>
+
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 all_products">
+                <div class="col product mb-3 dec">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/2149400856.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">اضاءة منزلية حديثة</h3>
+                            <p class="test">مصابيح بتصاميم فنية تزيد من جمال منزلك</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 80$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col product mb-3 fur">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/1688.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">تشكيلة كنب جديدة</h3>
+                            <p class="test">تصاميم عصرية بألوان الموسم و لمسات فخمة</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">200$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col product mb-3 dec">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/2149427983.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">كراسي مكتب مريحة</h3>
+                            <p class="test">تصاميم عملية تجمع بين الراحة و الاناقة</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 50$</span>
+                                <span class="test">75$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col product mb-3 fur">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/2148982015.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">أسرَّة و غرف نوم حديثة</h3>
+                            <p class="test">راحة و أناقة بتصاميم ترضي كل الأذواق</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 200$</span>
+                                <span class="test">300$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col product mb-3 dec">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/5632.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">ديكورات للمساحات صغيرة</h3>
+                            <p class="test">أفكار ذكية لتجديد المنزل بدون عناء</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 70$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col product mb-3 fur">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/8460.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">طاولات طعام أنيقة</h3>
+                            <p class="test">طاولات أنيقة بمقاسات و ألوان تناسب كل الأذواق</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 dec">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/miror.avif" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test"> المرايا</h3>
+                            <p class="test">أضف لمسة دفء وأناقة إلى منزلك مع سجاد بتصاميم عصرية وخامات فاخرة تناسب كل
+                                الأذواق.</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 dec">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/رف.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">الرفوف</h3>
+                            <p class="test">رفوف عصرية تساعدك على عرض مقتنياتك المفضلة وتنظيم المساحات بأسلوب جميل.</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 dec">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/لوحة.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">لوحات الحائط</h3>
+                            <p class="test">لوحات فنية بتصاميم عصرية وكلاسيكية تمنح منزلك طابعًا فريدًا وشخصية مميزة.
+                            </p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 fur">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/خزانة" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">الخزائن</h3>
+                            <p class="test">خزائن عملية بتصاميم أنيقة تساعدك على تنظيم مساحتك والحفاظ على جمال ديكور
+                                منزلك.</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 fur">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/ستائر.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">الستائر</h3>
+                            <p class="test">ستائر فاخرة بخامات ناعمة وألوان دافئة تضبط الضوء وتضيف لمسة من الرقي والدفء
+                                لكل غرفة في المنزل.</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 fur">
+                    <div class="card overflow-hidden">
+                        <div class="quick-icons">
+                            <a href="#quick-product" data-bs-toggle="modal"><i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img height="300" src="images/HighlandCarpet_1132494634.jpg" alt="">
+                        <div class="product-info p-2">
+                            <h3 class="test">سجاد أنيق يكمّل جمال بيتك</h3>
+                            <p class="test">أضف لمسة دفء وأناقة إلى منزلك مع سجاد بتصاميم عصرية وخامات فاخرة تناسب كل
+                                الأذواق.</p>
+                            <div class="stars mb-2">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price mb-2">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                class="btn btn-danger w-100">اضافة إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- .all_products -->
+        </div><!-- .container -->
+    </section>
+    <!-- end products -->
+
+
+
+
+    <section class="new-products">
+        <div class="container-fluid">
+            <h2 class="text-center section-title">أحدث المنتجات</h2>
+            <!-- Slider main container -->
+            <div class="swiper">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                    <!-- Slides -->
+
+                    <div class="col product mb-3 dec swiper-slide">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img height="300" src="images/درج.webp" alt="">
+                            <div class="product-info p-2">
+                                <h3 class="test"> وحدات تخزين</h3>
+                                <p class="test">
+                                    قطع عملية تستخدم لتخزين الأدوات الصغيرة والملابس والإكسسوارات.</p>
+                                <div class="stars mb-2">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price mb-2">
+                                    <span class="test">السعر 150$</span>
+                                    <span class="test">100$</span>
+                                </div>
+                                <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                    class="btn btn-danger w-100">اضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3 dec swiper-slide">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img height="300" src="images/خزن مطبخ.webp" alt="">
+                            <div class="product-info p-2">
+                                <h3 class="test"> خزن مطبخ</h3>
+                                <p class="test">
+                                    خزائن مصممة بعناية لتوفير أقصى قدر من التخزين والتنظيم في المطبخ.</p>
+                                <div class="stars mb-2">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price mb-2">
+                                    <span class="test">السعر 150$</span>
+                                    <span class="test">100$</span>
+                                </div>
+                                <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                    class="btn btn-danger w-100">اضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3 dec swiper-slide">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img height="300" src="images/تربيزة" alt="">
+                            <div class="product-info p-2">
+                                <h3 class="test"> طاولات</h3>
+                                <p class="test">
+                                    تصاميم متعددة الاستخدام — من طاولات الطعام العائلية إلى طاولات القهوة الأنيقة. تجمع
+                                    بين المتانة والجمال.</p>
+                                <div class="stars mb-2">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price mb-2">
+                                    <span class="test">السعر 150$</span>
+                                    <span class="test">100$</span>
+                                </div>
+                                <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                    class="btn btn-danger w-100">اضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3 dec swiper-slide">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img height="300" src="images/شفنيرة.jpg" alt="">
+                            <div class="product-info p-2">
+                                <h3 class="test"> طاولة تجميل</h3>
+                                <p class="test">قطعة أنيقة تجمع بين الجمال والوظيفة، تحتوي على مجموعة من الأدراج الواسعة
+                                    لتخزين الملابس أو المستلزمات اليومية.</p>
+                                <div class="stars mb-2">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price mb-2">
+                                    <span class="test">السعر 150$</span>
+                                    <span class="test">100$</span>
+                                </div>
+                                <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                    class="btn btn-danger w-100">اضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3 dec swiper-slide">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img height="300" src="images/طاولة-تلفزيون-خشب-كوستال-1024x1024.webp" alt="">
+                            <div class="product-info p-2">
+                                <h3 class="test"> طاولة تلفاز</h3>
+                                <p class="test">
+                                    بتصاميم أنيقة وأدراج عملية لتنظيم الأجهزة والكابلات. .</p>
+                                <div class="stars mb-2">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price mb-2">
+                                    <span class="test">السعر 150$</span>
+                                    <span class="test">100$</span>
+                                </div>
+                                <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                    class="btn btn-danger w-100">اضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3 dec swiper-slide">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img height="300" src="images/تخزين.avif" alt="">
+                            <div class="product-info p-2">
+                                <h3 class="test"> مقعد تخزين</h3>
+                                <p class="test">مقاعد بغطاء علوي يمكن فتحه لتخزين البطانيات أو الأحذية.
+                                    .</p>
+                                <div class="stars mb-2">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price mb-2">
+                                    <span class="test">السعر 150$</span>
+                                    <span class="test">100$</span>
+                                </div>
+                                <button onclick="alert('تم إضافة المنتج إلى السلة بنجاح')"
+                                    class="btn btn-danger w-100">اضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- If we need pagination -->
+                    <!-- <div class="swiper-pagination"></div> -->
+
+                    <!-- If we need navigation buttons -->
+
+
+                    <!-- If we need scrollbar -->
+                    <!-- <div class="swiper-scrollbar"></div> -->
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+    </section>
+
+
+
+
+    <div class="modal fade" id="quick-product" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5 my-2 " id="exampleModalToggleLabel">وحدات تخزين</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col ">
+                            <img width="100%" class="mt-3" src="images/درج.webp" alt="وحدات التخزين">
+                            <button class="btn btn-primary w-100 mt-2">كافة التفاصيل</button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5">وحدات تخزين خشبية</h1>
+                            <p class="product-discription">
+                                تصاميم ذكية تساعدك على الحفاظ على النظام والجمال في أي مساحة. تتنوع بين الأدراج، الرفوف،
+                                والخزائن المغلقة، لتناسب كل احتياجاتك المنزلية. مصنوعة من خامات متينة بلمسة عصرية تضيف
+                                أناقة عملية لكل ركن في المنزل.
+                            </p>
+                            <div class="quick-reviews">
+                                <span>تقييمات المستخدمين</span>
+                                <div class="stars mb-2 d-inline-flex">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-2 d-inline-flex">
+                                <span class="test">السعر 150$</span>
+                                <span class="test">100$</span>
+                            </div>
+                            <div class="btns d-flex gap-3">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn ">1</button>
+                                    <button type="button" class="btn ">-</button>
+                                </div>
+                                <div class="d-flex gap-1 add-btn">
+                                    <button class="btn btn-danger">اضافة إلى السلة</button>
+                                    <button class="btn btn-success">الشراء الآن</button>
+                                </div>
+
+                            </div>
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">اثاث</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="ads">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-3 gap-3 flex-md-nowrap m-3">
+                <div class="col ad d-flex justify-content-center overflow-hidden p-0">
+                    <div class="overlay"></div>
+                    <img class="img-fluid h-100" src="images/fur1.webp" alt="">
+                    <div class="ad-info">
+                        <h3>أقوى العروض على الأثاث المنزلي</h3>
+                        <p>لا تفوت فرصة الاستفادة من الحسومات الشهرية</p>
+                        <button class="btn btn-danger">أطلب الآن</button>
+                    </div>
+                </div>
+                <div class="col ad d-flex justify-content-center overflow-hidden p-0">
+                    <div class="overlay"></div>
+                    <img class="img-fluid h-100" src="images/بيت2.jpg" alt="">
+                    <div class="ad-info">
+                        <h3>أقوى العروض على غرف النوم الفاخرة!</h3>
+                        <p>احصل على الراحة والأناقة بأسعار استثنائية مع الحسومات الشهرية الحصرية على أسرّة، خزائن،
+                            وطقم النوم الكامل.</p>
+                        <button class="btn btn-danger">أطلب الآن</button>
+                    </div>
+                </div>
+                <div class="col ad d-flex justify-content-center overflow-hidden p-0">
+                    <div class="overlay"></div>
+                    <img class="img-fluid h-100" src="images/بيت3.webp" alt="">
+                    <div class="ad-info">
+                        <h3>أقوى العروض على أثاث المطبخ العصري</h3>
+                        <p> جدّد مطبخك بأناقة واستفد من الحسومات الشهرية المميزة على أطقم المطابخ والأدوات المنزلية.
+                        </p>
+                        <button class="btn btn-danger">أطلب الآن</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- start weekend products -->
+    <section class="week-products">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                <div class="col">
+                    <h4 class="mini-title">الخصومات الأسبوعية</h4>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/oc.jpg" alt="">
+                                <div class="product-info">
+                                    <p>ساعات مميزة</p>
+                                    <p>35$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/تخت خصم.jpg" alt="">
+                                <div class="product-info">
+                                    <p>أسرَّة مريحة</p>
+                                    <p>100$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/تخت اطفال خصم.jpg" alt="">
+                                <div class="product-info">
+                                    <p>سرير أطفال </p>
+                                    <p>95$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="col">
+                    <h4 class="mini-title">الخصومات الأسبوعية</h4>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" height="150" src="images/تريا خصم.webp" alt="">
+                                <div class="product-info">
+                                    <p> ثريات مميزة</p>
+                                    <p>150$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/خزانة احذية خصم.jpg" alt="">
+                                <div class="product-info">
+                                    <p>خزانة أحذية</p>
+                                    <p>125$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" height="150" src="images/طاولة مكتب خصم.jpg" alt="">
+                                <div class="product-info">
+                                    <p>طاولة مكتب</p>
+                                    <p>110$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="col">
+                    <h4 class="mini-title">الخصومات الشهرية</h4>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/لوحت خصم.webp" alt="">
+                                <div class="product-info">
+                                    <p>لوحات</p>
+                                    <p>35$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/طاولة تلفاز خصم.jpg" alt="">
+                                <div class="product-info">
+                                    <p>طاولة تلفاز</p>
+                                    <p>75$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/تريزة خصم.jpg" alt="">
+                                <div class="product-info">
+                                    <p>طاولات قهوة</p>
+                                    <p>50$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="col">
+                    <h4 class="mini-title">الخصومات الشهرية</h4>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" height="150" src="images/فازات خصم.webp" alt="">
+                                <div class="product-info">
+                                    <p>فازات رائعة</p>
+                                    <p>80$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/درابزين خصم.jpg" alt="">
+                                <div class="product-info">
+                                    <p>درابزين مميز</p>
+                                    <p>90$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="mb-2">
+                        <a href="product.html">
+
+                            <div class="product-sm d-flex align-items-center">
+                                <img width="150" src="images/مرايا خصم.jpg" alt="">
+                                <div class="product-info">
+                                    <p>مرايا</p>
+                                    <p>20$</p>
+
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end weekend products -->
+   
+    <footer>
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                <div class="col f1 mb-3">
+                    <img class="w-50" src="images/123-removebg-preview.png" alt="">
+                    <p class="">
+                        متجرنا يهتم بتقديم أجود أنواع الأثاث و توفير كل جديد يرضي عملاءنا
+                    </p>
+                    <ul class="navbar-nav ">
+                        <li><i class="fa-solid fa-location-dot"></i>تركيا-اسطنبول</li>
+                        <li><i class="fa-solid fa-phone"></i>0949948735</li>
+                        <li><i class="fa-solid fa-envelope"></i>la.space@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="col f2 mb-3">
+                    <h3>أهم الروابط</h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">الرئيسية</a></li>
+                        <li><a href="">المنتجات </a></li>
+                        <li><a href="">الشحن والتوصيل</a></li>
+                        <li><a href="">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col f3 mb-3">
+                    <h3>التصنيفات </h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">غرف الجلوس</a> </li>
+                        <li><a href="">غرف النوم</a> </li>
+                        <li><a href="">المطبخ</a></li>
+                        <li><a href="">الديكورات</a></li>
+                    </ul>
+                </div>
+                <div class="col f4 mb-3">
+                    <h3>النشرة البريدية</h3>
+                    <p> استكشفوا مجموعتنا الجديدة من الاثاث العصري</p>
+                    <form action="">
+                        <input type="text" placeholder="الرجاء إدخال البريد الالكتروني" class="form-control">
+                        <button class="btn btn-danger w-100">اشترك الآن</button>
+                    </form>
+                </div>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 mt-3">
+                <div class="col d-flex justify-content-between">
+                    <img class="img-fluid w-50" src="images/1212.png" alt="">
+                </div>
+                <div class="col d-flex justify-content-end">
+                    <p class=" text-center">جميع الحقوق محفوظة لمتجر 2025&regLaSpace</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+    <div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel2">Modal 2</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">Hide this modal and show the first with the button below.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-primary" data-bs-target="#quick-product" data-bs-toggle="modal">Back to
+                        first</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!-- imagesLoaded helps Isotope layout correctly and quickly after images load -->
+    <script src="https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+    <script>
+        // initialize Isotope after DOM ready
+        $(function () {
+            var $grid = $('.all_products').isotope({
+                itemSelector: '.product',
+                layoutMode: 'fitRows',
+                percentPosition: true
+            });
+
+            // ensure layout after images load (fast and correct)
+            $grid.imagesLoaded().progress(function () {
+                $grid.isotope('layout');
+            });
+
+            // filter buttons
+            $('.filter-button-group').on('click', 'button', function () {
+                var filterValue = $(this).attr('data-filter') || '*';
+                $grid.isotope({ filter: filterValue });
+
+                $('.filter-button-group button').removeClass('active');
+                $(this).addClass('active');
+            });
+
+            // optional: apply default filter (all) to ensure initial layout is correct
+            $grid.isotope({ filter: '*' });
+        });
+    </script>
+</body>
+
+</html>
